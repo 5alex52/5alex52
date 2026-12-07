@@ -66,7 +66,7 @@
 
 ## 💼 Experience
 
-### Senior Python Developer (AI / LLM) **Mosaix**
+### Senior Python Developer (AI / LLM) · **Mosaix**
 `Nov 2026 — Present · Remote` · Enterprise, on-prem, AI/ML Integration
 
 ### Senior Python Developer · **Qualitica**
