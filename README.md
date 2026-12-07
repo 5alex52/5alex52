@@ -66,6 +66,9 @@
 
 ## 💼 Experience
 
+### Senior Python Developer (AI / LLM) **Mosaix**
+`Nov 2026 — Present · Remote` · Enterprise, on-prem, AI/ML Integration
+
 ### Senior Python Developer · **Qualitica**
 `Nov 2023 — Oct 2025 · Remote` · ChemTech, Distributed Systems, AI/ML Integration
 
